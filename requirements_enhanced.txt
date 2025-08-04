@@ -1,0 +1,67 @@
+# Original requirements
+Flask==2.3.3
+Flask-Login==0.6.3
+Flask-SQLAlchemy==3.0.5
+Flask-WTF==1.1.1
+WTForms==3.0.1
+Werkzeug==2.3.7
+SQLAlchemy==2.0.21
+Jinja2==3.1.2
+MarkupSafe==2.1.3
+itsdangerous==2.1.2
+click==8.1.7
+blinker==1.6.3
+python-dotenv==1.0.0
+
+# Enhanced AI Agent requirements
+selenium==4.15.0
+opencv-python==4.8.1.78
+Pillow==10.0.1
+numpy==1.24.3
+requests==2.31.0
+
+# Computer Vision and Image Processing
+opencv-contrib-python==4.8.1.78
+scikit-image==0.21.0
+matplotlib==3.7.2
+
+# AI and Machine Learning
+torch==2.0.1
+torchvision==0.15.2
+transformers==4.33.2
+
+# Web Automation
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# Async and Threading
+asyncio-mqtt==0.13.0
+aiohttp==3.8.5
+
+# Data Processing
+pandas==2.0.3
+json5==0.9.14
+
+# Security and Cryptography
+cryptography==41.0.4
+pycryptodome==3.18.0
+
+# Networking
+websockets==11.0.3
+
+
+# Testing and Development
+pytest==7.4.2
+pytest-flask==1.2.0
+pytest-cov==4.1.0
+
+# Monitoring and Logging
+psutil==5.9.5
+loguru==0.7.2
+
+# Additional utilities
+python-dateutil==2.8.2
+pytz==2023.3
+uuid==1.30
+dataclasses-json==0.5.14
+
